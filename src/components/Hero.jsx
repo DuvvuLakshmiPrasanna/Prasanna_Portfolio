@@ -2,7 +2,6 @@ import { motion } from "framer-motion";
 import { ComputersCanvas } from "./canvas";
 import { styles } from "../styles";
 
-
 const Hero = () => {
   return (
     <section className="relative w-full   h-screen mx-auto">
@@ -18,8 +17,8 @@ const Hero = () => {
             Hi, I'm <span className="text-[#915eff]">Prasanna</span>
           </h1>
           <p className={`${styles.heroSubText} mt-2 text-white`}>
-            Full Stack Developer | Data Science Enthusiast<br className="sm:block hidden" />{" "}
-            
+            Full Stack Developer | Data Science Enthusiast
+            <br className="sm:block hidden" />{" "}
           </p>
         </div>
       </div>
@@ -27,7 +26,7 @@ const Hero = () => {
       <div className="absolute sm:bottom-24 bottom-36 w-full flex justify-center items-center">
         <a href="#about">
           <div className="w-[35px] h-[64px] rounded-3xl border-4 border-secondary flex justify-center items-start p-2">
-            <motion.dev
+            <motion.div
               animate={{
                 y: [0, 24, 0],
               }}

@@ -37,35 +37,27 @@ const ProjectCard = ({
             loading="lazy"
             className="w-full h-full object-cover rounded-2xl"
           />
-
-          <div className="absolute  inset-0 flex justify-end mt-3 card-img_hover">
-            <div
-              onClick={() => {
-                window.open(source_code_link, "_blank");
-              }}
-              className="black-gradient w-10 h-10 rounded-full flex items-center justify-center cursor-pointer"
-            >
-              <img
-                src={`${github}${github.includes("?") ? "&" : "?"}tr=f-auto`}
-                alt="GitHub Icon"
-                loading="lazy"
-                width="50%"
-                height="50%"
-                className="object-contain w-1/2 h-1/2"
-              />
-            </div>
-          </div>
         </div>
         <div className="mt-5">
           <h3 className="text-white font-bold text-[24px]">{name}</h3>
           <p className="text-secondary mt-4 text-[15px]">{description}</p>
         </div>
-        <div className="mt-4 flex flex-wrap gap-2">
-          {tags.map((tag) => (
-            <p key={tag.name} className={`${tag.color} taxt-[15px]`}>
-              #{tag.name}
-            </p>
-          ))}
+        <div className="mt-4 flex items-center justify-between flex-wrap gap-2">
+          <div className="flex flex-wrap gap-2">
+            {tags.map((tag) => (
+              <p key={tag.name} className={`${tag.color} text-[15px]`}>
+                #{tag.name}
+              </p>
+            ))}
+          </div>
+          <div className="mt-2 sm:mt-0">
+            <button
+              onClick={() => window.open(live_website_link, "_blank")}
+              className="bg-[#915eff] text-white px-4 py-2 rounded-lg hover:opacity-90 transition"
+            >
+              Live Demo
+            </button>
+          </div>
         </div>
       </Tilt>
     </motion.div>

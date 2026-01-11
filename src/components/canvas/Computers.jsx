@@ -5,7 +5,7 @@ import { Canvas } from "@react-three/fiber";
 import CanvasLoader from "../Loader";
 
 const Computers = ({ isMobile }) => {
-  const computer = useGLTF("/desktop_pc/scene.gltf");
+  const computer = useGLTF(`${import.meta.env.BASE_URL}desktop_pc/scene.gltf`);
 
   useEffect(() => {
     computer.scene.traverse((child) => {
@@ -27,11 +27,11 @@ const Computers = ({ isMobile }) => {
         castShadow
         shadow-mapSize={1024}
       />
-      <Float 
-       speed={2} // 🔁 Float animation speed
-  rotationIntensity={0.2} // 🔁 Slow subtle rotation
-  floatIntensity={1.5} // 🔁 How much it moves up/down
-  floatingRange={[0, 0]}
+      <Float
+        speed={2} // 🔁 Float animation speed
+        rotationIntensity={0.2} // 🔁 Slow subtle rotation
+        floatIntensity={1.5} // 🔁 How much it moves up/down
+        floatingRange={[0, 0]}
       >
         <primitive
           object={computer.scene}
@@ -75,7 +75,7 @@ const ComputersCanvas = () => {
       <Suspense fallback={<CanvasLoader />}>
         <OrbitControls
           enableZoom={false}
-           enableRotate={true} 
+          enableRotate={true}
           maxPolarAngle={Math.PI / 2}
           minPolarAngle={Math.PI / 2}
         />

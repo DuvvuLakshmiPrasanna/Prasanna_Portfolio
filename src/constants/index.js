@@ -175,16 +175,16 @@ const testimonials = [
 
 const projects = [
   {
-    name: "LUMIX – AI-Powered Tools",
+    name: "AI World",
     description:
-      "Built an AI-rich development environment integrating intelligent search, AI assistant, project drives, and placement guidance to streamline developer workflows and enhance productivity.",
+      "AI World is a multi-feature web platform that showcases different AI-powered tools and modules in a single unified interface. It includes interactive sections, clean UI design, and smooth navigation to explore AI concepts and utilities. The project focuses on frontend architecture, modular design, and user-friendly experience.",
     tags: [
       {
-        name: "Html",
+        name: "HTML",
         color: "blue-text-gradient",
       },
       {
-        name: "Css",
+        name: "CSS",
         color: "green-text-gradient",
       },
       {
@@ -193,54 +193,52 @@ const projects = [
       },
     ],
     image: macbookpro,
-    source_code_link: "https://lumixproject.onrender.com",
-    live_website_link: "https://lumixproject.onrender.com",
+    source_code_link: "",
+    live_website_link: "https://duvvulakshmiprasanna.github.io/AI_World/",
+  },
+  {
+    name: "Placify",
+    description:
+      "Placify is a student-focused career guidance website that provides information about jobs, internships, and courses in one place. It is designed as a simple and clean static website to help students easily explore career opportunities and learning resources.",
+    tags: [
+      {
+        name: "HTML",
+        color: "blue-text-gradient",
+      },
+      {
+        name: "CSS",
+        color: "green-text-gradient",
+      },
+      {
+        name: "JavaScript",
+        color: "pink-text-gradient",
+      },
+    ],
+    image: falverra,
+    source_code_link: "",
+    live_website_link: "https://duvvulakshmiprasanna.github.io/placify/",
   },
   {
     name: "Notice Hub",
     description:
-      "Developed a modern web-based notice hub platform to centralize and display announcements, ensuring easy access and improved communication for users with a clean, responsive interface.",
+      "Notice Hub is a centralized digital notice board web application designed to share announcements and updates efficiently. It provides a clean interface for viewing notices and helps reduce dependency on physical notice boards.",
     tags: [
       {
-        name: "Html",
+        name: "HTML",
         color: "blue-text-gradient",
       },
       {
-        name: "css",
-        color: "pink-text-gradient",
+        name: "CSS",
+        color: "green-text-gradient",
       },
       {
         name: "JavaScript",
-        color: "green-text-gradient",
-      },
-    ],
-    image: falverra,
-    source_code_link: "https://sushmitadasari.github.io/Notice_hub/",
-    live_website_link: "https://sushmitadasari.github.io/Notice_hub/",
-  },
-  {
-    name: "Library Management System",
-    description:
-      "I built a library management system using data structures like stacks and queues to streamline the book borrowing and return process.",
-    tags: [
-      {
-        name: "DSA",
-        color: "blue-text-gradient",
-      },
-      {
-        name: "java",
-        color: "green-text-gradient",
-      },
-      {
-        name: "cpp",
         color: "pink-text-gradient",
       },
     ],
     image: tripguide,
-    // github link ⬇️
-    source_code_link: "https://github.com/DuvvuLakshmiPrasanna/code-blooded.git",
-    // project link ⬇️
-    live_website_link: "https://github.com/DuvvuLakshmiPrasanna/code-blooded.git",
+    source_code_link: "",
+    live_website_link: "https://duvvulakshmiprasanna.github.io/Notice_Hub/",
   },
 ];
 
